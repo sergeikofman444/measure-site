@@ -35,23 +35,17 @@ export const projects: Record<string, Project> = {
         </i>
         <br />
         <br />
-        Artefacts is my upcoming debut album, to be released on Halocline Trance
+        Artefacts is my debut album, released on Halocline Trance
         in 2026. Following the release of my EP "I Hear the Scent of Change and
-        Stillness", in this project I am diving deeper into a world of frantic
+        Stillness", project further explores a world of frantic
         grooves, shimmering detail, and raw acoustic elements.
         <br />
         <br />
-        Listen to the first two singles, <i>GHOST</i> and <i>Memory Capsule</i>.
-        <div className="py-4 flex justify-center">
+        The album is available on vinyl and digital download at Bandcamp, and is on all major streaming platforms.
+        <div className="py-4 px-4 flex justify-center">
           <iframe
-            className=" w-200"
-            src="https://bandcamp.com/EmbeddedPlayer/track=2062103585/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/"
-          />
-        </div>
-        <div className="py-4 flex justify-center">
-          <iframe
-            className="w-200"
-            src="https://bandcamp.com/EmbeddedPlayer/track=3380936215/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/"
+            className="w-200 h-135 md:h-130"
+            src="https://bandcamp.com/EmbeddedPlayer/album=216626786/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=true/artwork=small/transparent=true/"
           />
         </div>
         I built a site with some more information about the album, which I used
@@ -61,7 +55,7 @@ export const projects: Record<string, Project> = {
         </Link>
         . The site is handbuilt with html, css, and javascript, using P5.js for
         interactive visuals. Find the documentation{" "}
-        <Link href="https://github.com/sergeikofman-dealmaker/artefacts-online">
+        <Link href="https://github.com/sergeikofman444/artefacts-online">
           <u>here</u>
         </Link>
         .
