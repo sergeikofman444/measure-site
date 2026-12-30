@@ -62,33 +62,6 @@ export const projects: Record<string, Project> = {
       </div>
     ),
   },
-  city_centre_dc: {
-    title: "City Centre DC",
-    type: ["commercial"],
-    slug: "city_centre",
-    content: (
-      <>
-        <div className="text-md font-normal space-mono-regular py-5">
-          Multi-asset 2025 holiday campaign by{" "}
-          <Link href="https://www.citycenterdc.com/">
-            <u>CityCentreDC</u>
-          </Link>
-          , with the primary visual featured on their homepage.
-          <br />
-          <br />
-          Directed by Corentin Leroux.
-        </div>
-        <div className="relative w-full h-0 pb-[56.25%]">
-          <iframe
-            src="https://player.vimeo.com/video/1118826185?h=07b8cf3fe7"
-            title="vimeo-player"
-            allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media; web-share"
-            className="absolute inset-0 w-full h-full"
-          />
-        </div>
-      </>
-    ),
-  },
   hedonist: {
     title: "The Hedonist",
     type: ["film"],
@@ -118,6 +91,59 @@ export const projects: Record<string, Project> = {
           <Link href="https://www.imdb.com/title/tt33398476/">
             <u>Letterboxd</u>
           </Link>
+        </div>
+      </>
+    ),
+  },
+  charlie_health: {
+    title: "Charlie Health",
+    type: ["commercial"],
+    slug: "charlie_health",
+    content: (
+      <>
+        <div className="text-md font-normal space-mono-regular py-5">
+          Multi-asset 2026 campaign by{" "}
+          <Link href="https://www.charliehealth.com/">
+            <u>Charlie Health.</u>
+          </Link>
+          <br />
+          <br />
+          Directed by Mason Wise.
+        </div>
+        <div className="relative w-full h-0 pb-[56.25%]">
+          <iframe
+            className="absolute top-0 left-0 w-full h-full"
+            src="https://www.youtube.com/embed/P5S5QEk2cbs?si=L6dVZtQk89voq_xx"
+            title="YouTube video player"
+            allowFullScreen
+          />
+        </div>
+      </>
+    ),
+  },
+  city_centre_dc: {
+    title: "City Centre DC",
+    type: ["commercial"],
+    slug: "city_centre",
+    content: (
+      <>
+        <div className="text-md font-normal space-mono-regular py-5">
+          Multi-asset 2025 holiday campaign by{" "}
+          <Link href="https://www.citycenterdc.com/">
+            <u>CityCentreDC</u>
+          </Link>
+          , with the primary visual featured on their homepage.
+          <br />
+          <br />
+          Directed by Corentin Leroux.
+        </div>
+        <div className="relative w-full h-0 pb-[56.25%]">
+          <iframe
+            src="https://player.vimeo.com/video/1118826185?h=07b8cf3fe7"
+            title="vimeo-player"
+            allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media; web-share"
+            className="absolute inset-0 w-full h-full"
+          />
         </div>
       </>
     ),
